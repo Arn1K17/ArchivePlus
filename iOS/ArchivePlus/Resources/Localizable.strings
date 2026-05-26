@@ -1,0 +1,77 @@
+// Общее
+"app.name" = "Архив+";
+"btn.save" = "Сохранить";
+"btn.cancel" = "Отмена";
+"btn.close" = "Закрыть";
+"btn.back" = "Назад";
+
+// Auth
+"auth.welcome" = "Добро пожаловать";
+"auth.subtitle" = "Государственный архив РК";
+"auth.email" = "Email";
+"auth.password" = "Пароль";
+"auth.login" = "Войти";
+"auth.register" = "Зарегистрироваться";
+"auth.forgot" = "Забыли пароль?";
+"auth.fullname" = "ФИО";
+"auth.phone" = "Телефон (необязательно)";
+"auth.iin" = "ИИН (необязательно)";
+"auth.create" = "Создать аккаунт";
+
+// Reading room
+"room.title" = "Читальный зал";
+"room.book" = "Записаться";
+"room.capacity" = "Мест в день";
+"room.hours" = "Часы работы";
+"room.hours.value" = "09:00 — 17:00";
+"room.required" = "Что нужно";
+"room.required.value" = "Удостоверение личности";
+"room.notifications" = "Уведомления";
+"room.notifications.value" = "Подтверждение на email";
+
+// Booking form
+"booking.title" = "Запись в читальный зал";
+"booking.fullname" = "ФИО";
+"booking.purpose" = "Цель обращения";
+"booking.fund" = "Фонд / дело (необязательно)";
+"booking.date" = "Дата посещения";
+"booking.time" = "Время посещения";
+"booking.hall" = "Зал";
+"booking.comment" = "Комментарий";
+"booking.submit" = "Отправить заявку";
+"booking.no.slots" = "Нет доступных слотов на эту дату";
+"booking.select.time" = "Пожалуйста, выберите время посещения";
+"booking.sent.title" = "Заявка отправлена!";
+"booking.sent.message" = "Ожидайте подтверждения от архивиста.";
+
+// Bookings list
+"bookings.title" = "Мои заявки";
+"bookings.empty" = "Нет заявок. Перейдите в Читальный зал.";
+"bookings.history" = "История посещений";
+"bookings.cancel" = "Отменить";
+
+// Status
+"status.pending" = "На рассмотрении";
+"status.confirmed" = "Подтверждено";
+"status.rejected" = "Отказано";
+"status.cancelled" = "Отменено";
+
+// Profile
+"profile.title" = "Профиль";
+"profile.personal" = "Личные данные";
+"profile.notifications" = "Уведомления";
+"profile.language" = "Язык";
+"profile.bookings" = "Мои заявки";
+"profile.history" = "История";
+"profile.help" = "Помощь";
+"profile.logout" = "Выйти";
+"profile.logout.confirm" = "Выйти из аккаунта?";
+
+// Admin
+"admin.title" = "Панель архивиста";
+"admin.all" = "Все";
+"admin.pending" = "Ожидают";
+"admin.confirmed" = "Подтверждённые";
+"admin.confirm" = "Подтвердить";
+"admin.reject" = "Отказать";
+"admin.reject.reason" = "Причина отказа";

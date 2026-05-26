@@ -1,0 +1,253 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		195E1CF98E8E47AEA0C078CC /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 678C0AE769EE41E1A9CC9771 /* Extensions.swift */; };
+		3D466CA258CD4FB19D4DC033 /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72EDFFCEFEBC41B8AA2E5445 /* LoginViewController.swift */; };
+		3DBAFBDDC1044F70B7E74422 /* APButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 476B8F4B0CCC431EB6F27C58 /* APButton.swift */; };
+		49206F49868D4D7B816B2365 /* LogoHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CC9C735573141C2804A86AD /* LogoHelper.swift */; };
+		4F4F870207F44504B4DB3A88 /* MainTabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9589268B6F6A453BA8C2787B /* MainTabBarController.swift */; };
+		565F34623D534ACDB1E0C824 /* BookingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58648134775F4972BAF48D3D /* BookingsViewController.swift */; };
+		67BE4AAF1A854A34BAFDC4D3 /* ReadingRoomViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 166D31692F2A4601B7FC87EC /* ReadingRoomViewController.swift */; };
+		6EC22F363B324132AFBDA584 /* APTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92575AE74E3C4E2D9ABD8775 /* APTextField.swift */; };
+		72727CDE1D4A410EBE0B28FC /* RegisterViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0C01B85E2944912B849E0A1 /* RegisterViewController.swift */; };
+		7E6DA63230184B05AA36F9E6 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79C49760D53B4ABDB8F0E612 /* APIClient.swift */; };
+		7FAADAE733404B0D8B0FC49A /* BookingFormViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0F87DA314F94B4DA792A834 /* BookingFormViewController.swift */; };
+		8239967275984BB5AE150488 /* AdminDashboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1567E80C18634A56AF5B2AAD /* AdminDashboardViewController.swift */; };
+		C6640F0E56FB4D38AB0BB420 /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F39DBCFF2314FD599F455F2 /* ProfileViewController.swift */; };
+		D45CF4D2C6444B05AA6F651E /* LocalizationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 302CC10FB1C249CCA2E661E4 /* LocalizationManager.swift */; };
+		E884F2311A934A2FA26C22E7 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2E23EA65ADD460CABC4D503 /* AppDelegate.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1567E80C18634A56AF5B2AAD /* AdminDashboardViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AdminDashboardViewController.swift; path = ArchivePlus/Modules/Admin/AdminDashboardViewController.swift; sourceTree = "<group>"; };
+		166D31692F2A4601B7FC87EC /* ReadingRoomViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ReadingRoomViewController.swift; path = ArchivePlus/Modules/ReadingRoom/ReadingRoomViewController.swift; sourceTree = "<group>"; };
+		302CC10FB1C249CCA2E661E4 /* LocalizationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LocalizationManager.swift; path = ArchivePlus/Services/LocalizationManager.swift; sourceTree = "<group>"; };
+		3F39DBCFF2314FD599F455F2 /* ProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ProfileViewController.swift; path = ArchivePlus/Modules/Profile/ProfileViewController.swift; sourceTree = "<group>"; };
+		476B8F4B0CCC431EB6F27C58 /* APButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = APButton.swift; path = ArchivePlus/Common/UIComponents/APButton.swift; sourceTree = "<group>"; };
+		58648134775F4972BAF48D3D /* BookingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BookingsViewController.swift; path = ArchivePlus/Modules/Profile/BookingsViewController.swift; sourceTree = "<group>"; };
+		5CC9C735573141C2804A86AD /* LogoHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LogoHelper.swift; path = ArchivePlus/Common/Extensions/LogoHelper.swift; sourceTree = "<group>"; };
+		678C0AE769EE41E1A9CC9771 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Extensions.swift; path = ArchivePlus/Common/Extensions/Extensions.swift; sourceTree = "<group>"; };
+		72EDFFCEFEBC41B8AA2E5445 /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LoginViewController.swift; path = ArchivePlus/Modules/Auth/LoginViewController.swift; sourceTree = "<group>"; };
+		79C49760D53B4ABDB8F0E612 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = APIClient.swift; path = ArchivePlus/Services/APIClient.swift; sourceTree = "<group>"; };
+		861E735FA8834E1581114135 /* ArchivePlus.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ArchivePlus.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		92575AE74E3C4E2D9ABD8775 /* APTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = APTextField.swift; path = ArchivePlus/Common/UIComponents/APTextField.swift; sourceTree = "<group>"; };
+		9589268B6F6A453BA8C2787B /* MainTabBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MainTabBarController.swift; path = ArchivePlus/App/MainTabBarController.swift; sourceTree = "<group>"; };
+		A0C01B85E2944912B849E0A1 /* RegisterViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RegisterViewController.swift; path = ArchivePlus/Modules/Auth/RegisterViewController.swift; sourceTree = "<group>"; };
+		E0F87DA314F94B4DA792A834 /* BookingFormViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BookingFormViewController.swift; path = ArchivePlus/Modules/ReadingRoom/BookingFormViewController.swift; sourceTree = "<group>"; };
+		E2E23EA65ADD460CABC4D503 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = ArchivePlus/App/AppDelegate.swift; sourceTree = "<group>"; };
+		F353F9AEE5AA49B2AD6508B4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = ArchivePlus/App/Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B5F10982F40F49F3A67093C3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7CF6DE2109CB42A9A86364E6 = {
+			isa = PBXGroup;
+			children = (
+				F353F9AEE5AA49B2AD6508B4 /* Info.plist */,
+				E2E23EA65ADD460CABC4D503 /* AppDelegate.swift */,
+				9589268B6F6A453BA8C2787B /* MainTabBarController.swift */,
+				5CC9C735573141C2804A86AD /* LogoHelper.swift */,
+				678C0AE769EE41E1A9CC9771 /* Extensions.swift */,
+				476B8F4B0CCC431EB6F27C58 /* APButton.swift */,
+				92575AE74E3C4E2D9ABD8775 /* APTextField.swift */,
+				1567E80C18634A56AF5B2AAD /* AdminDashboardViewController.swift */,
+				166D31692F2A4601B7FC87EC /* ReadingRoomViewController.swift */,
+				E0F87DA314F94B4DA792A834 /* BookingFormViewController.swift */,
+				3F39DBCFF2314FD599F455F2 /* ProfileViewController.swift */,
+				58648134775F4972BAF48D3D /* BookingsViewController.swift */,
+				A0C01B85E2944912B849E0A1 /* RegisterViewController.swift */,
+				72EDFFCEFEBC41B8AA2E5445 /* LoginViewController.swift */,
+				79C49760D53B4ABDB8F0E612 /* APIClient.swift */,
+				302CC10FB1C249CCA2E661E4 /* LocalizationManager.swift */,
+				E3242E54E5014EDF911C35B1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E3242E54E5014EDF911C35B1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				861E735FA8834E1581114135 /* ArchivePlus.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		59CAE3E8B28A45C99322B215 /* ArchivePlus */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 85C823AE76194F6CA0001F20 /* Build configuration list for PBXNativeTarget "ArchivePlus" */;
+			buildPhases = (
+				B383FBDD7E894FF89E098495 /* Sources */,
+				B5F10982F40F49F3A67093C3 /* Frameworks */,
+				1707C8883ACC460487654C32 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ArchivePlus;
+			productName = ArchivePlus;
+			productReference = 861E735FA8834E1581114135 /* ArchivePlus.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D54209B6E0A9427E829145CF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					59CAE3E8B28A45C99322B215 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 04BAB9687F534CF9A10E936D /* Build configuration list for PBXProject "ArchivePlus" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				ru,
+				kk,
+				Base,
+			);
+			mainGroup = 7CF6DE2109CB42A9A86364E6;
+			productRefGroup = E3242E54E5014EDF911C35B1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				59CAE3E8B28A45C99322B215 /* ArchivePlus */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1707C8883ACC460487654C32 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B383FBDD7E894FF89E098495 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E884F2311A934A2FA26C22E7 /* AppDelegate.swift in Sources */,
+				4F4F870207F44504B4DB3A88 /* MainTabBarController.swift in Sources */,
+				49206F49868D4D7B816B2365 /* LogoHelper.swift in Sources */,
+				195E1CF98E8E47AEA0C078CC /* Extensions.swift in Sources */,
+				3DBAFBDDC1044F70B7E74422 /* APButton.swift in Sources */,
+				6EC22F363B324132AFBDA584 /* APTextField.swift in Sources */,
+				8239967275984BB5AE150488 /* AdminDashboardViewController.swift in Sources */,
+				67BE4AAF1A854A34BAFDC4D3 /* ReadingRoomViewController.swift in Sources */,
+				7FAADAE733404B0D8B0FC49A /* BookingFormViewController.swift in Sources */,
+				C6640F0E56FB4D38AB0BB420 /* ProfileViewController.swift in Sources */,
+				565F34623D534ACDB1E0C824 /* BookingsViewController.swift in Sources */,
+				72727CDE1D4A410EBE0B28FC /* RegisterViewController.swift in Sources */,
+				3D466CA258CD4FB19D4DC033 /* LoginViewController.swift in Sources */,
+				7E6DA63230184B05AA36F9E6 /* APIClient.swift in Sources */,
+				D45CF4D2C6444B05AA6F651E /* LocalizationManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0638D9DCD12A4063A95E0260 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_IDENTIFIER = kz.archiveplus.app;
+				DEVELOPMENT_TEAM = PGTLMS9M6Z;
+				INFOPLIST_FILE = ArchivePlus/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kz.archiveplus.app;
+				PRODUCT_NAME = ArchivePlus;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		82F50AF4ECC44405B139707A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F7B52E0EC20C4EF58E9C7730 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FCB34598345D4D8F915F1D79 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_IDENTIFIER = kz.archiveplus.app;
+				DEVELOPMENT_TEAM = PGTLMS9M6Z;
+				INFOPLIST_FILE = ArchivePlus/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kz.archiveplus.app;
+				PRODUCT_NAME = ArchivePlus;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		04BAB9687F534CF9A10E936D /* Build configuration list for PBXProject "ArchivePlus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7B52E0EC20C4EF58E9C7730 /* Debug */,
+				82F50AF4ECC44405B139707A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		85C823AE76194F6CA0001F20 /* Build configuration list for PBXNativeTarget "ArchivePlus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0638D9DCD12A4063A95E0260 /* Debug */,
+				FCB34598345D4D8F915F1D79 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D54209B6E0A9427E829145CF /* Project object */;
+}
